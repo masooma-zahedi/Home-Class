@@ -25,7 +25,7 @@ import TypingQAImageSlider from "../sections/word/TypingQAImageSlider";
 export default function Home() {
   return (<>
   {/* <h4 className="bg-warning p-2 text-center rounded my-2 mx-1" style={{color:" #1a2099ff"}}>بچه ها داستان زیر را بخوانند و از روی 4 جمله آن یک بار بنویسند .</h4> */}
-  <h4 className="bg-warning p-2 text-center rounded my-2 mx-1" style={{color:" #1a2099ff"}}>بچه ها داستان زیر را بخوانند وکلمات آن  با معنی دو بار بنویسند .</h4>
+  <h4 className="bg-warning p-2 text-center rounded my-2 mx-1" style={{color:" #1a2099ff"}}>بچه ها داستان زیر را بخوانند وکلمات آن  با معنی سه بار بنویسند .</h4>
       {/* <SentenceObject/> */}
       {/* <TypingImageText/> */}
       {/* <WordFlipBox/> */}
@@ -35,7 +35,7 @@ export default function Home() {
         description="متن فارسی داستان زیر را بخوانید."
         videoFileName={`${process.env.PUBLIC_URL}/video/fox&crew.mp4`}  // فقط اسم فایل ویدیوی mp4
         /> */}
-    <StoryPage3 groupKey="alefba" wantedTitle="عَروسَکِ نَرمِ کِریس" />
+    <StoryPage3 groupKey="alefba" wantedTitle="ظَرفِ ظَریفِ بَهار" />
     {/* <TypingQAImageSlider/> */}
     {/* <BalloonGame/> */}
       {/* <ObjectSentenceGame/> */}
